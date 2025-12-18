@@ -1,0 +1,7 @@
+{
+  "name": "LittleSteps Kindergarten Management",
+  "description": "A comprehensive, cloud-based platform for managing kindergarten operations and child development tracking, designed for administrators, teachers, and parents.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
